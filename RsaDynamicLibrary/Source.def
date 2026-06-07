@@ -1,0 +1,8 @@
+LIBRARY "RsaDynamicLibrary"
+EXPORTS
+    IsPrime             @1
+    GetGCD              @2
+    FindModInverse      @3
+    SafePowerMod        @4
+    GenerateRSAKeyPair  @5
+    RSACoreTransform    @6

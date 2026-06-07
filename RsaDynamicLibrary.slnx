@@ -1,0 +1,12 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="DllChecksumUtility/DllChecksumUtility.vcxproj" Id="868a0473-73db-48f2-af23-9d0f91159035" />
+  <Project Path="ResourceLibraryEN/ResourceLibraryEN.vcxproj" Id="718584af-9e80-46c3-ac3b-4ccb1be9cd3d" />
+  <Project Path="ResourceLibraryUA/ResourceLibraryUA.vcxproj" Id="4f132ba0-b9a1-478d-9296-f2c957af95f9" />
+  <Project Path="RsaClientApp/RsaClientApp.vcxproj" Id="7226254f-3726-46c1-97a6-1a2322707f1f" />
+  <Project Path="RsaDynamicClientApp/RsaDynamicClientApp.vcxproj" Id="192024ab-8cb3-4a6d-aa51-18af9d869c5e" />
+  <Project Path="RsaDynamicLibrary/RsaDynamicLibrary.vcxproj" Id="6a9ed64f-5a43-423e-a238-14c33e6c1cd1" />
+</Solution>
